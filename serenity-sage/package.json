@@ -1,0 +1,16 @@
+{
+  "name": "serenity-sage",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sage — the virtual health guide for Serenity Health Care Center. Next.js wrapper with secure Anthropic proxy and ActiveCampaign lead capture.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^14.2.35",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
